@@ -45,4 +45,4 @@
 - [ ]No .DS_Stores / debuggers / console.logs.
 - [ ]Organize into /assets and /lib.
 
-
+- [ ] GFM task list 3
